@@ -1,0 +1,67 @@
+# 寻茶记 · Tea Chronicle (https://tea.umipedia.com)
+> Part of the UmiPedia Interactive Science & Culture Constellation (https://www.umipedia.com/)
+
+## Overview
+Tea Chronicle (寻茶记) is a pure-static interactive Song Dynasty tea table, Chabaixi water-ink foam painting studio, Lu Yu boiling acoustics simulator, and 24-tea brewing chemistry lab covering all six Chinese tea classes (Green, White, Yellow, Oolong, Black, Fermented Pu-erh) plus global botanical infusions.
+
+## Language Editions (6 Curated Locales)
+- Simplified Chinese (default root): https://tea.umipedia.com/
+- Traditional Chinese (zh-HK): https://tea.umipedia.com/zh-hk/
+- English (global x-default): https://tea.umipedia.com/en/
+- Japanese: https://tea.umipedia.com/ja/
+- Turkish: https://tea.umipedia.com/tr/
+- Arabic (RTL): https://tea.umipedia.com/ar/
+
+## Core Interactive Hubs
+- Tea Alchemy Brew Lab: https://tea.umipedia.com/brew-lab/ | https://tea.umipedia.com/en/brew-lab/
+- Song Dynasty Chabaixi Studio: https://tea.umipedia.com/chabaixi/ | https://tea.umipedia.com/en/chabaixi/
+- World Tea Atlas (24 Curated Teas): https://tea.umipedia.com/teas/ | https://tea.umipedia.com/en/teas/
+- Two Millennia of Tea Evolution: https://tea.umipedia.com/evolution/ | https://tea.umipedia.com/en/evolution/
+- Tea Science & History Quiz (12 Questions): https://tea.umipedia.com/trivia/ | https://tea.umipedia.com/en/trivia/
+- Tea Comparisons Hub: https://tea.umipedia.com/compare/ | https://tea.umipedia.com/en/compare/
+
+## Embeddable Tea Temperature Widget (Free iframe, noindex)
+- Chinese: https://tea.umipedia.com/embed/brew-temp/
+- English: https://tea.umipedia.com/en/embed/brew-temp/
+
+## 24 Curated World Teas
+- Dragon Well (Longjing) (西湖龙井（特级明前）) — Green, 80°C (76–84°C), 3g/100ml, 150s | ZH: https://tea.umipedia.com/teas/dragon-well/ | EN: https://tea.umipedia.com/en/teas/dragon-well/
+- Dongting Biluochun (Green Snail Spring) (洞庭碧螺春（太湖果香绿茶）) — Green, 76°C (72–80°C), 2.5g/100ml, 120s | ZH: https://tea.umipedia.com/teas/biluochun/ | EN: https://tea.umipedia.com/en/teas/biluochun/
+- Bai Hao Yin Zhen (Silver Needle White) (福鼎白毫银针（特级白茶）) — White, 76°C (72–82°C), 4g/100ml, 210s | ZH: https://tea.umipedia.com/teas/silver-needle-white/ | EN: https://tea.umipedia.com/en/teas/silver-needle-white/
+- Bai Mu Dan (White Peony) (政和白牡丹（芽叶兼备白茶）) — White, 84°C (80–88°C), 4g/100ml, 90s | ZH: https://tea.umipedia.com/teas/white-peony/ | EN: https://tea.umipedia.com/en/teas/white-peony/
+- Junshan Yinzhen (Junshan Silver Needle Yellow) (君山银针（中国黄茶之冠）) — Yellow, 82°C (78–86°C), 3g/100ml, 180s | ZH: https://tea.umipedia.com/teas/junshan-yinzhen/ | EN: https://tea.umipedia.com/en/teas/junshan-yinzhen/
+- Mengding Huangya (Mengding Yellow Bud) (蒙顶黄芽（千年贡茶之源）) — Yellow, 83°C (79–87°C), 3g/100ml, 120s | ZH: https://tea.umipedia.com/teas/mengding-huangya/ | EN: https://tea.umipedia.com/en/teas/mengding-huangya/
+- Da Hong Pao (Big Red Robe) (武夷大红袍（岩茶之王）) — Oolong, 98°C (93–100°C), 5g/100ml, 25s | ZH: https://tea.umipedia.com/teas/da-hong-pao/ | EN: https://tea.umipedia.com/en/teas/da-hong-pao/
+- Anxi Tieguanyin (Iron Goddess) (安溪铁观音（清香兰韵乌龙）) — Oolong, 94°C (90–97°C), 5g/100ml, 30s | ZH: https://tea.umipedia.com/teas/tieguanyin/ | EN: https://tea.umipedia.com/en/teas/tieguanyin/
+- Fenghuang Dancong (Ya Shi Xiang / Silver Flower Oolong) (凤凰单丛·鸭屎香（茶中香水）) — Oolong, 96°C (92–99°C), 5.5g/100ml, 18s | ZH: https://tea.umipedia.com/teas/fenghuang-dancong/ | EN: https://tea.umipedia.com/en/teas/fenghuang-dancong/
+- Alishan High Mountain Oolong (台湾阿里山高山乌龙（云雾金萱／青心）) — Oolong, 92°C (88–95°C), 4.5g/100ml, 45s | ZH: https://tea.umipedia.com/teas/alishan-oolong/ | EN: https://tea.umipedia.com/en/teas/alishan-oolong/
+- Zheng Shan Xiao Zhong (Lapsang Souchong) (正山小种（世界红茶鼻祖）) — Black, 95°C (90–97°C), 4g/100ml, 45s | ZH: https://tea.umipedia.com/teas/lapsang-souchong/ | EN: https://tea.umipedia.com/en/teas/lapsang-souchong/
+- Keemun Black Tea (Qimen Hongcha) (祁门红茶（世界三大高香红茶）) — Black, 92°C (88–95°C), 3.5g/100ml, 60s | ZH: https://tea.umipedia.com/teas/keemun-black/ | EN: https://tea.umipedia.com/en/teas/keemun-black/
+- Aged Ripe Pu-erh (Shou Puerh 2015) (勐海陈年熟普洱（2015 金芽）) — Fermented, 100°C (95–100°C), 6g/100ml, 15s | ZH: https://tea.umipedia.com/teas/ripe-puerh-2015/ | EN: https://tea.umipedia.com/en/teas/ripe-puerh-2015/
+- Anhua Fuzhuan Dark Tea (Golden Flowers) (安化茯砖茶（丝绸之路金花黑茶）) — Fermented, 100°C (96–100°C), 5.5g/100ml, 30s | ZH: https://tea.umipedia.com/teas/anhua-fuzhuan/ | EN: https://tea.umipedia.com/en/teas/anhua-fuzhuan/
+- Uji Ceremonial Matcha (京都宇治抹茶（宋代点茶生态位延续）) — Green, 72°C (68–78°C), 2g/100ml, 30s | ZH: https://tea.umipedia.com/teas/ceremonial-matcha/ | EN: https://tea.umipedia.com/en/teas/ceremonial-matcha/
+- Shizuoka Gyokuro (Jade Dew) (静冈玉露（极致低温鲜甜绿茶）) — Green, 60°C (60–66°C), 5g/100ml, 120s | ZH: https://tea.umipedia.com/teas/shizuoka-gyokuro/ | EN: https://tea.umipedia.com/en/teas/shizuoka-gyokuro/
+- Turkish Rize Black Tea (Rize Çayı) (土耳其里泽红茶（郁金香杯双层壶红茶）) — Black, 96°C (92–100°C), 4.5g/100ml, 180s | ZH: https://tea.umipedia.com/teas/turkish-rize-cay/ | EN: https://tea.umipedia.com/en/teas/turkish-rize-cay/
+- Moroccan Mint Tea (Maghrebi Atay) (摩洛哥薄荷茶（马格里布 Atay）) — Green, 85°C (80–88°C), 3.5g/100ml, 150s | ZH: https://tea.umipedia.com/teas/moroccan-mint/ | EN: https://tea.umipedia.com/en/teas/moroccan-mint/
+- Egyptian Karkadeh (Hibiscus Flower Infusion) (埃及洛神花茶（Karkadeh · 无咖啡因草本）) — Herbal, 94°C (88–98°C), 3.5g/100ml, 240s | ZH: https://tea.umipedia.com/teas/egyptian-karkadeh/ | EN: https://tea.umipedia.com/en/teas/egyptian-karkadeh/
+- Darjeeling First Flush (印度大吉岭春摘（茶中香槟）) — Black, 86°C (82–90°C), 3g/100ml, 150s | ZH: https://tea.umipedia.com/teas/darjeeling-first-flush/ | EN: https://tea.umipedia.com/en/teas/darjeeling-first-flush/
+- Ceylon Uva Highland Black Tea (锡兰乌瓦高地红茶（世界三大高香红茶）) — Black, 96°C (92–99°C), 3.5g/100ml, 180s | ZH: https://tea.umipedia.com/teas/ceylon-uva/ | EN: https://tea.umipedia.com/en/teas/ceylon-uva/
+- Earl Grey (Bergamot Black Tea) (格雷伯爵红茶（意大利佛手柑调香）) — Black, 92°C (88–95°C), 3.5g/100ml, 180s | ZH: https://tea.umipedia.com/teas/earl-grey/ | EN: https://tea.umipedia.com/en/teas/earl-grey/
+- South African Rooibos (Red Bush Tisane) (南非路易波士博士茶（天然零咖啡因红灌木）) — Herbal, 98°C (93–100°C), 3.5g/100ml, 240s | ZH: https://tea.umipedia.com/teas/rooibos-redbush/ | EN: https://tea.umipedia.com/en/teas/rooibos-redbush/
+- Chamomile Blossom Infusion (黄金洋甘菊花茶（无咖啡因安神草本）) — Herbal, 90°C (85–94°C), 2.5g/100ml, 240s | ZH: https://tea.umipedia.com/teas/chamomile-blossom/ | EN: https://tea.umipedia.com/en/teas/chamomile-blossom/
+
+## 8 Featured Tea Comparisons
+- Green Tea vs. Oolong Tea: Freshness vs. Floral Depth (绿茶 vs 乌龙茶：不发酵清鲜与半发酵花果香) | ZH: https://tea.umipedia.com/compare/green-tea-vs-oolong/ | EN: https://tea.umipedia.com/en/compare/green-tea-vs-oolong/
+- Dragon Well vs. Matcha: Pan-Fired Leaf vs. Stone-Milled (西湖龙井 vs 宇治抹茶：炒青原叶与遮阴点茶) | ZH: https://tea.umipedia.com/compare/longjing-vs-matcha/ | EN: https://tea.umipedia.com/en/compare/longjing-vs-matcha/
+- Raw Pu-erh (Sheng) vs. Ripe Pu-erh (Shou) (普洱生茶 vs 普洱熟茶：晒青陈化与渥堆醇厚) | ZH: https://tea.umipedia.com/compare/raw-puerh-vs-ripe-puerh/ | EN: https://tea.umipedia.com/en/compare/raw-puerh-vs-ripe-puerh/
+- White Tea vs. Green Tea: Sun-Withered vs. Heat-Fixed (白茶 vs 绿茶：不炒不揉毫香与鲜爽杀青) | ZH: https://tea.umipedia.com/compare/white-tea-vs-green-tea/ | EN: https://tea.umipedia.com/en/compare/white-tea-vs-green-tea/
+- Oolong vs. Black Tea: Roasted Florals vs. Malty Sweetness (乌龙茶 vs 红茶：岩骨花香与茶黄素蜜韵) | ZH: https://tea.umipedia.com/compare/oolong-vs-black-tea/ | EN: https://tea.umipedia.com/en/compare/oolong-vs-black-tea/
+- Gongfu Cha vs. Western Brewing: Ratio & Extraction (功夫茶 vs 西式壶泡：高投茶快出汤与低投茶长浸) | ZH: https://tea.umipedia.com/compare/gongfu-vs-western-brew/ | EN: https://tea.umipedia.com/en/compare/gongfu-vs-western-brew/
+- Matcha vs. Gyokuro: Whisked Powder vs. Low-Temp Infusion (抹茶 vs 玉露：石磨击拂浓汤与低温滴露鲜汁) | ZH: https://tea.umipedia.com/compare/matcha-vs-gyokuro/ | EN: https://tea.umipedia.com/en/compare/matcha-vs-gyokuro/
+- Turkish Çay vs. English Black Tea: Twin Kettle vs. Teapot (土耳其红茶 vs 英式红茶：双层壶兔血红与佛手柑骨瓷) | ZH: https://tea.umipedia.com/compare/turkish-cay-vs-english-black-tea/ | EN: https://tea.umipedia.com/en/compare/turkish-cay-vs-english-black-tea/
+
+## UmiPedia Constellation Siblings
+- UmiPedia Hub: https://www.umipedia.com/ (ZH: https://www.umipedia.com/zh-cn/)
+- Coffee Alchemy Lab: https://coffee.umipedia.com/ (ZH: https://coffee.umipedia.com/zh-cn/)
+- Dino Encyclopedia: https://dino.umipedia.com/
+- WebApp Evolution: https://webera.umipedia.com/

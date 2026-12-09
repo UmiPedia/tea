@@ -1,0 +1,14 @@
+/zh-cn / 301
+/zh-cn/* /:splat 301
+/zh-CN / 301
+/zh-CN/* /:splat 301
+/zh_CN / 301
+/zh_CN/* /:splat 301
+/zh-tw /zh-hk/ 301
+/zh-tw/* /zh-hk/:splat 301
+/zh-TW /zh-hk/ 301
+/zh-TW/* /zh-hk/:splat 301
+/zh-HK /zh-hk/ 301
+/zh-HK/* /zh-hk/:splat 301
+/zh_HK /zh-hk/ 301
+/zh_HK/* /zh-hk/:splat 301
