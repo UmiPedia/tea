@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://tea.umipedia.com/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/" />
@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/zh-hk/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/" />
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/" />
@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ja/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/" />
@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/tr/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/" />
@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ar/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/" />
@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/brew-lab/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/brew-lab/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/brew-lab/" />
@@ -86,7 +86,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/chabaixi/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/chabaixi/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/chabaixi/" />
@@ -98,7 +98,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/teas/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/" />
@@ -110,7 +110,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/evolution/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/evolution/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/evolution/" />
@@ -122,7 +122,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/trivia/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/trivia/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/trivia/" />
@@ -134,7 +134,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/zh-hk/brew-lab/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/brew-lab/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/brew-lab/" />
@@ -146,7 +146,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/zh-hk/chabaixi/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/chabaixi/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/chabaixi/" />
@@ -158,7 +158,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/zh-hk/teas/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/" />
@@ -170,7 +170,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/zh-hk/evolution/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/evolution/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/evolution/" />
@@ -182,7 +182,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/zh-hk/trivia/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/trivia/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/trivia/" />
@@ -194,7 +194,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/brew-lab/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/brew-lab/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/brew-lab/" />
@@ -206,7 +206,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/chabaixi/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/chabaixi/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/chabaixi/" />
@@ -218,7 +218,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/teas/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/" />
@@ -230,7 +230,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/evolution/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/evolution/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/evolution/" />
@@ -242,7 +242,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/trivia/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/trivia/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/trivia/" />
@@ -254,7 +254,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ja/brew-lab/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/brew-lab/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/brew-lab/" />
@@ -266,7 +266,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ja/chabaixi/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/chabaixi/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/chabaixi/" />
@@ -278,7 +278,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ja/teas/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/" />
@@ -290,7 +290,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ja/evolution/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/evolution/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/evolution/" />
@@ -302,7 +302,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ja/trivia/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/trivia/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/trivia/" />
@@ -314,7 +314,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/tr/brew-lab/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/brew-lab/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/brew-lab/" />
@@ -326,7 +326,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/tr/chabaixi/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/chabaixi/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/chabaixi/" />
@@ -338,7 +338,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/tr/teas/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/" />
@@ -350,7 +350,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/tr/evolution/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/evolution/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/evolution/" />
@@ -362,7 +362,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/tr/trivia/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/trivia/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/trivia/" />
@@ -374,7 +374,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ar/brew-lab/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/brew-lab/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/brew-lab/" />
@@ -386,7 +386,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ar/chabaixi/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/chabaixi/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/chabaixi/" />
@@ -398,7 +398,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ar/teas/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/" />
@@ -410,7 +410,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ar/evolution/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/evolution/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/evolution/" />
@@ -422,7 +422,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ar/trivia/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/trivia/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/trivia/" />
@@ -434,7 +434,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/teas/dragon-well/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/dragon-well/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/dragon-well/" />
@@ -446,7 +446,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/teas/biluochun/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/biluochun/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/biluochun/" />
@@ -458,7 +458,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/teas/silver-needle-white/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/silver-needle-white/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/silver-needle-white/" />
@@ -470,7 +470,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/teas/white-peony/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/white-peony/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/white-peony/" />
@@ -482,7 +482,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/teas/junshan-yinzhen/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/junshan-yinzhen/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/junshan-yinzhen/" />
@@ -494,7 +494,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/teas/mengding-huangya/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/mengding-huangya/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/mengding-huangya/" />
@@ -506,7 +506,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/teas/da-hong-pao/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/da-hong-pao/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/da-hong-pao/" />
@@ -518,7 +518,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/teas/tieguanyin/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/tieguanyin/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/tieguanyin/" />
@@ -530,7 +530,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/teas/fenghuang-dancong/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/fenghuang-dancong/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/fenghuang-dancong/" />
@@ -542,7 +542,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/teas/alishan-oolong/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/alishan-oolong/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/alishan-oolong/" />
@@ -554,7 +554,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/teas/lapsang-souchong/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/lapsang-souchong/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/lapsang-souchong/" />
@@ -566,7 +566,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/teas/keemun-black/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/keemun-black/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/keemun-black/" />
@@ -578,7 +578,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/teas/ripe-puerh-2015/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/ripe-puerh-2015/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/ripe-puerh-2015/" />
@@ -590,7 +590,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/teas/anhua-fuzhuan/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/anhua-fuzhuan/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/anhua-fuzhuan/" />
@@ -602,7 +602,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/teas/ceremonial-matcha/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/ceremonial-matcha/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/ceremonial-matcha/" />
@@ -614,7 +614,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/teas/shizuoka-gyokuro/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/shizuoka-gyokuro/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/shizuoka-gyokuro/" />
@@ -626,7 +626,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/teas/turkish-rize-cay/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/turkish-rize-cay/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/turkish-rize-cay/" />
@@ -638,7 +638,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/teas/moroccan-mint/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/moroccan-mint/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/moroccan-mint/" />
@@ -650,7 +650,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/teas/egyptian-karkadeh/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/egyptian-karkadeh/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/egyptian-karkadeh/" />
@@ -662,7 +662,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/teas/darjeeling-first-flush/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/darjeeling-first-flush/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/darjeeling-first-flush/" />
@@ -674,7 +674,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/teas/ceylon-uva/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/ceylon-uva/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/ceylon-uva/" />
@@ -686,7 +686,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/teas/earl-grey/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/earl-grey/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/earl-grey/" />
@@ -698,7 +698,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/teas/rooibos-redbush/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/rooibos-redbush/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/rooibos-redbush/" />
@@ -710,7 +710,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/teas/chamomile-blossom/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/chamomile-blossom/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/chamomile-blossom/" />
@@ -722,7 +722,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/zh-hk/teas/dragon-well/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/dragon-well/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/dragon-well/" />
@@ -734,7 +734,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/zh-hk/teas/biluochun/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/biluochun/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/biluochun/" />
@@ -746,7 +746,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/zh-hk/teas/silver-needle-white/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/silver-needle-white/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/silver-needle-white/" />
@@ -758,7 +758,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/zh-hk/teas/white-peony/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/white-peony/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/white-peony/" />
@@ -770,7 +770,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/zh-hk/teas/junshan-yinzhen/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/junshan-yinzhen/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/junshan-yinzhen/" />
@@ -782,7 +782,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/zh-hk/teas/mengding-huangya/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/mengding-huangya/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/mengding-huangya/" />
@@ -794,7 +794,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/zh-hk/teas/da-hong-pao/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/da-hong-pao/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/da-hong-pao/" />
@@ -806,7 +806,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/zh-hk/teas/tieguanyin/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/tieguanyin/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/tieguanyin/" />
@@ -818,7 +818,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/zh-hk/teas/fenghuang-dancong/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/fenghuang-dancong/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/fenghuang-dancong/" />
@@ -830,7 +830,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/zh-hk/teas/alishan-oolong/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/alishan-oolong/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/alishan-oolong/" />
@@ -842,7 +842,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/zh-hk/teas/lapsang-souchong/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/lapsang-souchong/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/lapsang-souchong/" />
@@ -854,7 +854,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/zh-hk/teas/keemun-black/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/keemun-black/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/keemun-black/" />
@@ -866,7 +866,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/zh-hk/teas/ripe-puerh-2015/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/ripe-puerh-2015/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/ripe-puerh-2015/" />
@@ -878,7 +878,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/zh-hk/teas/anhua-fuzhuan/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/anhua-fuzhuan/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/anhua-fuzhuan/" />
@@ -890,7 +890,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/zh-hk/teas/ceremonial-matcha/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/ceremonial-matcha/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/ceremonial-matcha/" />
@@ -902,7 +902,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/zh-hk/teas/shizuoka-gyokuro/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/shizuoka-gyokuro/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/shizuoka-gyokuro/" />
@@ -914,7 +914,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/zh-hk/teas/turkish-rize-cay/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/turkish-rize-cay/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/turkish-rize-cay/" />
@@ -926,7 +926,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/zh-hk/teas/moroccan-mint/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/moroccan-mint/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/moroccan-mint/" />
@@ -938,7 +938,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/zh-hk/teas/egyptian-karkadeh/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/egyptian-karkadeh/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/egyptian-karkadeh/" />
@@ -950,7 +950,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/zh-hk/teas/darjeeling-first-flush/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/darjeeling-first-flush/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/darjeeling-first-flush/" />
@@ -962,7 +962,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/zh-hk/teas/ceylon-uva/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/ceylon-uva/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/ceylon-uva/" />
@@ -974,7 +974,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/zh-hk/teas/earl-grey/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/earl-grey/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/earl-grey/" />
@@ -986,7 +986,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/zh-hk/teas/rooibos-redbush/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/rooibos-redbush/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/rooibos-redbush/" />
@@ -998,7 +998,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/zh-hk/teas/chamomile-blossom/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/chamomile-blossom/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/chamomile-blossom/" />
@@ -1010,7 +1010,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/teas/dragon-well/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/dragon-well/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/dragon-well/" />
@@ -1022,7 +1022,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/teas/biluochun/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/biluochun/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/biluochun/" />
@@ -1034,7 +1034,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/teas/silver-needle-white/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/silver-needle-white/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/silver-needle-white/" />
@@ -1046,7 +1046,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/teas/white-peony/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/white-peony/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/white-peony/" />
@@ -1058,7 +1058,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/teas/junshan-yinzhen/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/junshan-yinzhen/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/junshan-yinzhen/" />
@@ -1070,7 +1070,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/teas/mengding-huangya/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/mengding-huangya/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/mengding-huangya/" />
@@ -1082,7 +1082,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/teas/da-hong-pao/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/da-hong-pao/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/da-hong-pao/" />
@@ -1094,7 +1094,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/teas/tieguanyin/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/tieguanyin/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/tieguanyin/" />
@@ -1106,7 +1106,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/teas/fenghuang-dancong/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/fenghuang-dancong/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/fenghuang-dancong/" />
@@ -1118,7 +1118,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/teas/alishan-oolong/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/alishan-oolong/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/alishan-oolong/" />
@@ -1130,7 +1130,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/teas/lapsang-souchong/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/lapsang-souchong/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/lapsang-souchong/" />
@@ -1142,7 +1142,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/teas/keemun-black/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/keemun-black/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/keemun-black/" />
@@ -1154,7 +1154,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/teas/ripe-puerh-2015/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/ripe-puerh-2015/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/ripe-puerh-2015/" />
@@ -1166,7 +1166,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/teas/anhua-fuzhuan/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/anhua-fuzhuan/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/anhua-fuzhuan/" />
@@ -1178,7 +1178,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/teas/ceremonial-matcha/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/ceremonial-matcha/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/ceremonial-matcha/" />
@@ -1190,7 +1190,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/teas/shizuoka-gyokuro/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/shizuoka-gyokuro/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/shizuoka-gyokuro/" />
@@ -1202,7 +1202,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/teas/turkish-rize-cay/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/turkish-rize-cay/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/turkish-rize-cay/" />
@@ -1214,7 +1214,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/teas/moroccan-mint/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/moroccan-mint/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/moroccan-mint/" />
@@ -1226,7 +1226,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/teas/egyptian-karkadeh/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/egyptian-karkadeh/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/egyptian-karkadeh/" />
@@ -1238,7 +1238,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/teas/darjeeling-first-flush/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/darjeeling-first-flush/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/darjeeling-first-flush/" />
@@ -1250,7 +1250,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/teas/ceylon-uva/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/ceylon-uva/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/ceylon-uva/" />
@@ -1262,7 +1262,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/teas/earl-grey/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/earl-grey/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/earl-grey/" />
@@ -1274,7 +1274,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/teas/rooibos-redbush/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/rooibos-redbush/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/rooibos-redbush/" />
@@ -1286,7 +1286,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/teas/chamomile-blossom/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/chamomile-blossom/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/chamomile-blossom/" />
@@ -1298,7 +1298,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ja/teas/dragon-well/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/dragon-well/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/dragon-well/" />
@@ -1310,7 +1310,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ja/teas/biluochun/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/biluochun/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/biluochun/" />
@@ -1322,7 +1322,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ja/teas/silver-needle-white/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/silver-needle-white/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/silver-needle-white/" />
@@ -1334,7 +1334,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ja/teas/white-peony/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/white-peony/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/white-peony/" />
@@ -1346,7 +1346,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ja/teas/junshan-yinzhen/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/junshan-yinzhen/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/junshan-yinzhen/" />
@@ -1358,7 +1358,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ja/teas/mengding-huangya/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/mengding-huangya/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/mengding-huangya/" />
@@ -1370,7 +1370,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ja/teas/da-hong-pao/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/da-hong-pao/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/da-hong-pao/" />
@@ -1382,7 +1382,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ja/teas/tieguanyin/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/tieguanyin/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/tieguanyin/" />
@@ -1394,7 +1394,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ja/teas/fenghuang-dancong/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/fenghuang-dancong/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/fenghuang-dancong/" />
@@ -1406,7 +1406,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ja/teas/alishan-oolong/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/alishan-oolong/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/alishan-oolong/" />
@@ -1418,7 +1418,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ja/teas/lapsang-souchong/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/lapsang-souchong/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/lapsang-souchong/" />
@@ -1430,7 +1430,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ja/teas/keemun-black/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/keemun-black/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/keemun-black/" />
@@ -1442,7 +1442,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ja/teas/ripe-puerh-2015/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/ripe-puerh-2015/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/ripe-puerh-2015/" />
@@ -1454,7 +1454,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ja/teas/anhua-fuzhuan/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/anhua-fuzhuan/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/anhua-fuzhuan/" />
@@ -1466,7 +1466,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ja/teas/ceremonial-matcha/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/ceremonial-matcha/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/ceremonial-matcha/" />
@@ -1478,7 +1478,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ja/teas/shizuoka-gyokuro/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/shizuoka-gyokuro/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/shizuoka-gyokuro/" />
@@ -1490,7 +1490,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ja/teas/turkish-rize-cay/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/turkish-rize-cay/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/turkish-rize-cay/" />
@@ -1502,7 +1502,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ja/teas/moroccan-mint/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/moroccan-mint/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/moroccan-mint/" />
@@ -1514,7 +1514,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ja/teas/egyptian-karkadeh/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/egyptian-karkadeh/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/egyptian-karkadeh/" />
@@ -1526,7 +1526,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ja/teas/darjeeling-first-flush/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/darjeeling-first-flush/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/darjeeling-first-flush/" />
@@ -1538,7 +1538,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ja/teas/ceylon-uva/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/ceylon-uva/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/ceylon-uva/" />
@@ -1550,7 +1550,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ja/teas/earl-grey/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/earl-grey/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/earl-grey/" />
@@ -1562,7 +1562,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ja/teas/rooibos-redbush/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/rooibos-redbush/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/rooibos-redbush/" />
@@ -1574,7 +1574,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ja/teas/chamomile-blossom/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/chamomile-blossom/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/chamomile-blossom/" />
@@ -1586,7 +1586,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/tr/teas/dragon-well/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/dragon-well/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/dragon-well/" />
@@ -1598,7 +1598,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/tr/teas/biluochun/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/biluochun/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/biluochun/" />
@@ -1610,7 +1610,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/tr/teas/silver-needle-white/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/silver-needle-white/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/silver-needle-white/" />
@@ -1622,7 +1622,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/tr/teas/white-peony/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/white-peony/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/white-peony/" />
@@ -1634,7 +1634,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/tr/teas/junshan-yinzhen/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/junshan-yinzhen/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/junshan-yinzhen/" />
@@ -1646,7 +1646,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/tr/teas/mengding-huangya/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/mengding-huangya/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/mengding-huangya/" />
@@ -1658,7 +1658,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/tr/teas/da-hong-pao/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/da-hong-pao/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/da-hong-pao/" />
@@ -1670,7 +1670,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/tr/teas/tieguanyin/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/tieguanyin/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/tieguanyin/" />
@@ -1682,7 +1682,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/tr/teas/fenghuang-dancong/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/fenghuang-dancong/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/fenghuang-dancong/" />
@@ -1694,7 +1694,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/tr/teas/alishan-oolong/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/alishan-oolong/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/alishan-oolong/" />
@@ -1706,7 +1706,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/tr/teas/lapsang-souchong/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/lapsang-souchong/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/lapsang-souchong/" />
@@ -1718,7 +1718,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/tr/teas/keemun-black/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/keemun-black/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/keemun-black/" />
@@ -1730,7 +1730,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/tr/teas/ripe-puerh-2015/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/ripe-puerh-2015/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/ripe-puerh-2015/" />
@@ -1742,7 +1742,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/tr/teas/anhua-fuzhuan/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/anhua-fuzhuan/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/anhua-fuzhuan/" />
@@ -1754,7 +1754,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/tr/teas/ceremonial-matcha/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/ceremonial-matcha/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/ceremonial-matcha/" />
@@ -1766,7 +1766,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/tr/teas/shizuoka-gyokuro/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/shizuoka-gyokuro/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/shizuoka-gyokuro/" />
@@ -1778,7 +1778,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/tr/teas/turkish-rize-cay/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/turkish-rize-cay/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/turkish-rize-cay/" />
@@ -1790,7 +1790,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/tr/teas/moroccan-mint/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/moroccan-mint/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/moroccan-mint/" />
@@ -1802,7 +1802,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/tr/teas/egyptian-karkadeh/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/egyptian-karkadeh/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/egyptian-karkadeh/" />
@@ -1814,7 +1814,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/tr/teas/darjeeling-first-flush/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/darjeeling-first-flush/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/darjeeling-first-flush/" />
@@ -1826,7 +1826,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/tr/teas/ceylon-uva/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/ceylon-uva/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/ceylon-uva/" />
@@ -1838,7 +1838,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/tr/teas/earl-grey/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/earl-grey/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/earl-grey/" />
@@ -1850,7 +1850,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/tr/teas/rooibos-redbush/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/rooibos-redbush/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/rooibos-redbush/" />
@@ -1862,7 +1862,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/tr/teas/chamomile-blossom/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/chamomile-blossom/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/chamomile-blossom/" />
@@ -1874,7 +1874,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ar/teas/dragon-well/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/dragon-well/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/dragon-well/" />
@@ -1886,7 +1886,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ar/teas/biluochun/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/biluochun/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/biluochun/" />
@@ -1898,7 +1898,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ar/teas/silver-needle-white/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/silver-needle-white/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/silver-needle-white/" />
@@ -1910,7 +1910,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ar/teas/white-peony/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/white-peony/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/white-peony/" />
@@ -1922,7 +1922,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ar/teas/junshan-yinzhen/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/junshan-yinzhen/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/junshan-yinzhen/" />
@@ -1934,7 +1934,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ar/teas/mengding-huangya/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/mengding-huangya/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/mengding-huangya/" />
@@ -1946,7 +1946,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ar/teas/da-hong-pao/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/da-hong-pao/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/da-hong-pao/" />
@@ -1958,7 +1958,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ar/teas/tieguanyin/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/tieguanyin/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/tieguanyin/" />
@@ -1970,7 +1970,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ar/teas/fenghuang-dancong/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/fenghuang-dancong/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/fenghuang-dancong/" />
@@ -1982,7 +1982,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ar/teas/alishan-oolong/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/alishan-oolong/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/alishan-oolong/" />
@@ -1994,7 +1994,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ar/teas/lapsang-souchong/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/lapsang-souchong/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/lapsang-souchong/" />
@@ -2006,7 +2006,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ar/teas/keemun-black/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/keemun-black/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/keemun-black/" />
@@ -2018,7 +2018,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ar/teas/ripe-puerh-2015/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/ripe-puerh-2015/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/ripe-puerh-2015/" />
@@ -2030,7 +2030,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ar/teas/anhua-fuzhuan/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/anhua-fuzhuan/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/anhua-fuzhuan/" />
@@ -2042,7 +2042,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ar/teas/ceremonial-matcha/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/ceremonial-matcha/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/ceremonial-matcha/" />
@@ -2054,7 +2054,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ar/teas/shizuoka-gyokuro/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/shizuoka-gyokuro/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/shizuoka-gyokuro/" />
@@ -2066,7 +2066,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ar/teas/turkish-rize-cay/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/turkish-rize-cay/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/turkish-rize-cay/" />
@@ -2078,7 +2078,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ar/teas/moroccan-mint/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/moroccan-mint/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/moroccan-mint/" />
@@ -2090,7 +2090,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ar/teas/egyptian-karkadeh/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/egyptian-karkadeh/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/egyptian-karkadeh/" />
@@ -2102,7 +2102,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ar/teas/darjeeling-first-flush/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/darjeeling-first-flush/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/darjeeling-first-flush/" />
@@ -2114,7 +2114,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ar/teas/ceylon-uva/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/ceylon-uva/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/ceylon-uva/" />
@@ -2126,7 +2126,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ar/teas/earl-grey/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/earl-grey/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/earl-grey/" />
@@ -2138,7 +2138,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ar/teas/rooibos-redbush/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/rooibos-redbush/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/rooibos-redbush/" />
@@ -2150,7 +2150,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/ar/teas/chamomile-blossom/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/teas/chamomile-blossom/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://tea.umipedia.com/zh-hk/teas/chamomile-blossom/" />
@@ -2162,7 +2162,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/compare/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/compare/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tea.umipedia.com/en/compare/" />
@@ -2170,7 +2170,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/compare/green-tea-vs-oolong/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/compare/green-tea-vs-oolong/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tea.umipedia.com/en/compare/green-tea-vs-oolong/" />
@@ -2178,7 +2178,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/compare/longjing-vs-matcha/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/compare/longjing-vs-matcha/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tea.umipedia.com/en/compare/longjing-vs-matcha/" />
@@ -2186,7 +2186,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/compare/raw-puerh-vs-ripe-puerh/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/compare/raw-puerh-vs-ripe-puerh/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tea.umipedia.com/en/compare/raw-puerh-vs-ripe-puerh/" />
@@ -2194,7 +2194,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/compare/white-tea-vs-green-tea/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/compare/white-tea-vs-green-tea/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tea.umipedia.com/en/compare/white-tea-vs-green-tea/" />
@@ -2202,7 +2202,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/compare/oolong-vs-black-tea/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/compare/oolong-vs-black-tea/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tea.umipedia.com/en/compare/oolong-vs-black-tea/" />
@@ -2210,7 +2210,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/compare/gongfu-vs-western-brew/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/compare/gongfu-vs-western-brew/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tea.umipedia.com/en/compare/gongfu-vs-western-brew/" />
@@ -2218,7 +2218,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/compare/matcha-vs-gyokuro/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/compare/matcha-vs-gyokuro/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tea.umipedia.com/en/compare/matcha-vs-gyokuro/" />
@@ -2226,7 +2226,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/compare/turkish-cay-vs-english-black-tea/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/compare/turkish-cay-vs-english-black-tea/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tea.umipedia.com/en/compare/turkish-cay-vs-english-black-tea/" />
@@ -2234,7 +2234,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/compare/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/compare/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tea.umipedia.com/en/compare/" />
@@ -2242,7 +2242,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/compare/green-tea-vs-oolong/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/compare/green-tea-vs-oolong/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tea.umipedia.com/en/compare/green-tea-vs-oolong/" />
@@ -2250,7 +2250,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/compare/longjing-vs-matcha/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/compare/longjing-vs-matcha/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tea.umipedia.com/en/compare/longjing-vs-matcha/" />
@@ -2258,7 +2258,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/compare/raw-puerh-vs-ripe-puerh/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/compare/raw-puerh-vs-ripe-puerh/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tea.umipedia.com/en/compare/raw-puerh-vs-ripe-puerh/" />
@@ -2266,7 +2266,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/compare/white-tea-vs-green-tea/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/compare/white-tea-vs-green-tea/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tea.umipedia.com/en/compare/white-tea-vs-green-tea/" />
@@ -2274,7 +2274,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/compare/oolong-vs-black-tea/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/compare/oolong-vs-black-tea/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tea.umipedia.com/en/compare/oolong-vs-black-tea/" />
@@ -2282,7 +2282,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/compare/gongfu-vs-western-brew/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/compare/gongfu-vs-western-brew/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tea.umipedia.com/en/compare/gongfu-vs-western-brew/" />
@@ -2290,7 +2290,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/compare/matcha-vs-gyokuro/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/compare/matcha-vs-gyokuro/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tea.umipedia.com/en/compare/matcha-vs-gyokuro/" />
@@ -2298,7 +2298,7 @@
   </url>
   <url>
     <loc>https://tea.umipedia.com/en/compare/turkish-cay-vs-english-black-tea/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tea.umipedia.com/compare/turkish-cay-vs-english-black-tea/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://tea.umipedia.com/en/compare/turkish-cay-vs-english-black-tea/" />
