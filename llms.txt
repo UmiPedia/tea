@@ -63,5 +63,6 @@ Tea Chronicle (寻茶记) is a pure-static interactive Song Dynasty tea table, C
 ## UmiPedia Constellation Siblings
 - UmiPedia Hub: https://www.umipedia.com/ (ZH: https://www.umipedia.com/zh-cn/)
 - Coffee Alchemy Lab: https://coffee.umipedia.com/ (ZH: https://coffee.umipedia.com/zh-cn/)
+- PawChronicle (Dog Science & 104 Breeds): https://dog.umipedia.com/ (ZH: https://dog.umipedia.com/zh-cn/)
 - Dino Encyclopedia: https://dino.umipedia.com/
 - WebApp Evolution: https://webera.umipedia.com/
